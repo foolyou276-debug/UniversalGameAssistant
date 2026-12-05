@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_glass"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="SOUND EQ &amp; VOICE CHANGER"
+            android:textColor="#00E5FF"
+            android:textSize="12.5sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/btnCloseAudioFx"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/bg_tool_btn"
+            android:gravity="center"
+            android:text=""
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GAME SOUND EQUALIZER" android:textColor="#8E99B0" android:textSize="9.5sp" android:textStyle="bold" android:layout_marginBottom="4dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+        <TextView android:id="@+id/btnEqNormal" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="NORMAL" android:textColor="#FFF" android:textSize="9.5sp" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnEqFootsteps" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="FOOTSTEP
+BOOST" android:textColor="#00E676" android:textSize="9sp" android:textStyle="bold" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnEqBass" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="GUNFIRE
+BASS" android:textColor="#FF9100" android:textSize="9sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LIVE MIC VOICE CHANGER" android:textColor="#8E99B0" android:textSize="9.5sp" android:textStyle="bold" android:layout_marginBottom="4dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+        <TextView android:id="@+id/btnVcOff" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="OFF" android:textColor="#FF3D57" android:textSize="9.5sp" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnVcGirl" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="GIRL" android:textColor="#00E5FF" android:textSize="9.5sp" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnVcDeep" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="DEEP" android:textColor="#FF9100" android:textSize="9.5sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/btnVcRobot" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="ROBOT" android:textColor="#00E676" android:textSize="9.5sp" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnVcAlien" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="ALIEN" android:textColor="#E040FB" android:textSize="9.5sp" />
+    </LinearLayout>
+</LinearLayout>

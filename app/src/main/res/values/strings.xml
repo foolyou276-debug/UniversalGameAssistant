@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Game Assistant</string>
+    <string name="auto_clicker_desc">Enables Auto Clicker (Tap) and Auto Swipe gestures inside games.</string>
+</resources>

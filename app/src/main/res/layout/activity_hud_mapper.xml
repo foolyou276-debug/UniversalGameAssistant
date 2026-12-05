@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hudRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0D12">
+
+    <ImageView
+        android:id="@+id/ivHudScreenshot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:contentDescription="HUD Screenshot" />
+
+    <!-- Top Control Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#CC0B0D12"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="HUD MAPPER: Drag buttons onto your HUD screenshot"
+            android:textColor="#00E5FF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnPickHudImg"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:backgroundTint="#1D2434"
+            android:text="LOAD HUD IMG"
+            android:textColor="#00E5FF"
+            android:textSize="10sp"
+            android:layout_marginEnd="6dp" />
+
+        <Button
+            android:id="@+id/btnSaveHudMap"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:backgroundTint="#00E676"
+            android:text="SAVE HUD"
+            android:textColor="#000000"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Draggable HUD Pins -->
+    <TextView android:id="@+id/pinFire" android:layout_width="58dp" android:layout_height="58dp" android:background="@drawable/bg_target_vol" android:gravity="center" android:text="FIRE" android:textColor="#FFF" android:textSize="10sp" android:textStyle="bold" />
+    <TextView android:id="@+id/pinJump" android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_target_tap" android:gravity="center" android:text="JUMP" android:textColor="#FFF" android:textSize="10sp" android:textStyle="bold" />
+    <TextView android:id="@+id/pinMedkit" android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_target_swipe" android:gravity="center" android:text="MEDI" android:textColor="#FFF" android:textSize="10sp" android:textStyle="bold" />
+    <TextView android:id="@+id/pinRun" android:layout_width="54dp" android:layout_height="54dp" android:background="@drawable/bg_target_tap" android:gravity="center" android:text="RUN" android:textColor="#FFF" android:textSize="10sp" android:textStyle="bold" />
+    <TextView android:id="@+id/pinJoy" android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/bg_target_swipe" android:gravity="center" android:text="JOY" android:textColor="#FFF" android:textSize="10sp" android:textStyle="bold" />
+
+</FrameLayout>

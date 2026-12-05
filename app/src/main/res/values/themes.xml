@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.GameAssistant" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF1744</item>
+        <item name="colorPrimaryVariant">#B71C1C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor">#12080B</item>
+        <item name="android:navigationBarColor">#12080B</item>
+        <item name="android:windowBackground">@drawable/bg_app_red_white</item>
+    </style>
+</resources>

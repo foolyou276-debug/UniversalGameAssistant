@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_glass"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="GAME NOTES" android:textColor="#00E5FF" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnNewNote" android:layout_width="wrap_content" android:layout_height="28dp" android:background="@drawable/bg_tool_btn_active" android:gravity="center" android:paddingStart="10dp" android:paddingEnd="10dp" android:text="+ NEW" android:textColor="#00E5FF" android:textSize="11sp" android:textStyle="bold" android:layout_marginEnd="6dp" />
+        <TextView android:id="@+id/btnCloseNotes" android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="" android:textColor="#FFFFFF" android:textSize="13sp" />
+    </LinearLayout>
+
+    <EditText android:id="@+id/etNoteTitle" android:layout_width="match_parent" android:layout_height="38dp" android:background="@drawable/bg_tool_btn" android:hint="Note Title..." android:textColor="#FFFFFF" android:textColorHint="#6E7A94" android:textSize="12.5sp" android:textStyle="bold" android:paddingStart="10dp" android:paddingEnd="10dp" android:singleLine="true" android:layout_marginBottom="6dp" />
+    <EditText android:id="@+id/etNoteBody" android:layout_width="match_parent" android:layout_height="90dp" android:background="@drawable/bg_tool_btn" android:gravity="top|start" android:hint="Write anything here..." android:textColor="#E4EAF5" android:textColorHint="#6E7A94" android:textSize="12sp" android:padding="10dp" android:inputType="textMultiLine" android:layout_marginBottom="8dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:id="@+id/btnSaveNote" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_boost_btn" android:gravity="center" android:text="SAVE" android:textColor="#061018" android:textSize="11sp" android:textStyle="bold" android:layout_marginEnd="5dp" />
+        <TextView android:id="@+id/btnPinNote" android:layout_width="76dp" android:layout_height="34dp" android:background="@drawable/bg_tool_btn_active" android:gravity="center" android:text="PIN HUD" android:textColor="#00E5FF" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginEnd="5dp" />
+        <TextView android:id="@+id/btnDeleteNote" android:layout_width="68dp" android:layout_height="34dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="DELETE" android:textColor="#FF3D57" android:textSize="10.5sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SAVED NOTES (TAP TO OPEN)" android:textColor="#8E99B0" android:textSize="9.5sp" android:textStyle="bold" android:layout_marginBottom="5dp" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="110dp">
+        <LinearLayout android:id="@+id/llNotesList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </ScrollView>
+</LinearLayout>

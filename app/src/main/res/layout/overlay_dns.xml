@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_glass"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:drawableStart="@drawable/ic_dns" android:drawablePadding="6dp" android:text="DNS SPEED &amp; NETWORK" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnCloseDns" android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="X" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_tool_btn" android:orientation="horizontal" android:padding="8dp" android:layout_marginBottom="10dp">
+        <TextView android:id="@+id/tvDnsLiveDown" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="DN 0K/s" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvDnsLiveUp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="UP 0K/s" android:textColor="#FFD6DE" android:textSize="11sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvDnsLivePing" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="PING --ms" android:textColor="#FF4D6D" android:textSize="11sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/btnTestAutoDns" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_boost_btn" android:gravity="center" android:text="TEST DNS SPEED &amp; AUTO-SELECT BEST" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" android:layout_marginBottom="6dp" />
+    <TextView android:id="@+id/tvDnsStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Active DNS: Default" android:textColor="#E0C8CE" android:textSize="10.5sp" android:layout_marginBottom="8dp" />
+    <LinearLayout android:id="@+id/llDnsResults" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginBottom="8dp" />
+    <TextView android:id="@+id/btnDisableDns" android:layout_width="match_parent" android:layout_height="34dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="TURN OFF CUSTOM DNS" android:textColor="#FF8FA3" android:textSize="10.5sp" android:textStyle="bold" />
+</LinearLayout>

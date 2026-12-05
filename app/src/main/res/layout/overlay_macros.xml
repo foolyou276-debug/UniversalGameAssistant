@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_glass"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="QUICK CHAT MACROS (1-TAP COPY)" android:textColor="#00E5FF" android:textSize="11.5sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnCloseMacros" android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="" android:textColor="#FFF" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/llMacroList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginBottom="8dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="38dp" android:orientation="horizontal">
+        <EditText android:id="@+id/etNewMacro" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:hint="Add new quick message..." android:textColor="#FFF" android:textColorHint="#6E7A94" android:textSize="11.5sp" android:paddingStart="8dp" android:paddingEnd="8dp" android:singleLine="true" />
+        <TextView android:id="@+id/btnAddMacro" android:layout_width="50dp" android:layout_height="match_parent" android:background="@drawable/bg_boost_btn" android:gravity="center" android:text="ADD" android:textColor="#061018" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginStart="6dp" />
+    </LinearLayout>
+</LinearLayout>

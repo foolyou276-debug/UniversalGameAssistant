@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_dark">#0F090B</color>
+    <color name="card_dark">#1F1418</color>
+    <color name="card_border">#45FFFFFF</color>
+    <color name="accent_cyan">#FF1744</color>
+    <color name="accent_green">#FFFFFF</color>
+    <color name="accent_orange">#FF4D6D</color>
+    <color name="accent_red">#D50000</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0C8CE</color>
+</resources>

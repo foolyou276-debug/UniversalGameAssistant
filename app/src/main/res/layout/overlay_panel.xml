@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="286dp"
+    android:layout_height="316dp"
+    android:orientation="horizontal"
+    android:background="@android:color/transparent">
+
+    <!-- SLIM LEFT LIQUID GLASS PILL RAIL (52dp wide, 4 clean tabs + live game icon + close) -->
+    <LinearLayout
+        android:layout_width="52dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="@drawable/bg_lg_rail"
+        android:paddingTop="10dp"
+        android:paddingBottom="9dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:layout_marginEnd="6dp">
+
+        <LinearLayout
+            android:id="@+id/tabHbPerf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:layout_marginBottom="3dp"
+            android:background="@drawable/bg_lg_opt_crimson">
+            <ImageView
+                android:id="@+id/ivTabPerf"
+                android:layout_width="17dp"
+                android:layout_height="17dp"
+                android:src="@drawable/ic_hb_perf"
+                android:contentDescription="Perf" />
+            <TextView
+                android:id="@+id/tvTabPerf"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Perf"
+                android:textColor="#FFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabHbTune"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:layout_marginBottom="3dp">
+            <ImageView
+                android:id="@+id/ivTabTune"
+                android:layout_width="17dp"
+                android:layout_height="17dp"
+                android:src="@drawable/ic_hb_tune"
+                android:alpha="0.72"
+                android:contentDescription="Tune" />
+            <TextView
+                android:id="@+id/tvTabTune"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tune"
+                android:textColor="#CCFFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabHbTools"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:layout_marginBottom="3dp">
+            <ImageView
+                android:id="@+id/ivTabTools"
+                android:layout_width="17dp"
+                android:layout_height="17dp"
+                android:src="@drawable/ic_hb_tools"
+                android:alpha="0.72"
+                android:contentDescription="Tools" />
+            <TextView
+                android:id="@+id/tvTabTools"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tools"
+                android:textColor="#CCFFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabHbApps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp">
+            <ImageView
+                android:id="@+id/ivTabApps"
+                android:layout_width="17dp"
+                android:layout_height="17dp"
+                android:src="@drawable/ic_hb_apps"
+                android:alpha="0.72"
+                android:contentDescription="Apps" />
+            <TextView
+                android:id="@+id/tvTabApps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Apps"
+                android:textColor="#CCFFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Live Active Game Circular Icon -->
+        <ImageView
+            android:id="@+id/ivPanelGameLogo"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_app_logo_circle"
+            android:layout_marginBottom="7dp"
+            android:contentDescription="Active Game" />
+
+        <!-- Liquid Glass Close Button -->
+        <ImageView
+            android:id="@+id/btnClosePanel"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:padding="6dp"
+            android:background="@drawable/bg_lg_opt_idle"
+            android:src="@drawable/ic_vec_edit"
+            android:contentDescription="Close" />
+
+        <View android:id="@+id/btnToolTheme" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- MAIN RIGHT GLOSSY LIQUID GLASS CARD (228dp wide) -->
+    <FrameLayout
+        android:layout_width="228dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_lg_card"
+        android:padding="11dp">
+
+        <!-- Hidden legacy telemetry anchors kept GONE for zero NPE -->
+        <TextView android:id="@+id/tvStatFps" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvStatCpu" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvStatGpu" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvStatRam" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvNetDown" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvNetUp" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvNetPing" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvTempBadge" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+        <TextView android:id="@+id/tvBatteryFooter" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+
+        <!-- ==================== PAGE 1: PERFORMANCE (100% CLEAN, ZERO CLUTTER) ==================== -->
+        <LinearLayout
+            android:id="@+id/pageHbPerf"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="HYPERBOOST LIQUID"
+                android:textColor="#DDFFFFFF"
+                android:textSize="8.5sp"
+                android:textStyle="bold|italic"
+                android:letterSpacing="0.18"
+                android:layout_marginBottom="6dp" />
+
+            <!-- DUAL 3D CRYSTAL DOME GAUGES -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+
+                <com.universal.gameassistant.HyperBoostGaugeView
+                    android:id="@+id/gaugeFps"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_lg_box"
+                    android:paddingTop="6dp"
+                    android:paddingBottom="6dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bat"
+                        android:textColor="#CCFFFFFF"
+                        android:textSize="7.5sp" />
+
+                    <TextView
+                        android:id="@+id/tvHbBattery"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="87%"
+                        android:textColor="#FFFFFF"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvHbTemp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="35.2°C"
+                        android:textColor="#E6FFFFFF"
+                        android:textSize="7.5sp" />
+                </LinearLayout>
+
+                <com.universal.gameassistant.HyperBoostGaugeView
+                    android:id="@+id/gaugeNet"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp" />
+            </LinearLayout>
+
+            <!-- LIQUID MERCURY 3-MODE PILL BAR -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_lg_pill_track"
+                android:padding="2.5dp"
+                android:layout_marginBottom="14dp">
+
+                <TextView
+                    android:id="@+id/btnModeLow"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Power-s.."
+                    android:textColor="#CCFFFFFF"
+                    android:textSize="8.8sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnModeBalanced"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Balanced"
+                    android:textColor="#CCFFFFFF"
+                    android:textSize="9sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnModePro"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Pro Gamer"
+                    android:textColor="#FFFFFF"
+                    android:textSize="9sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_lg_mode_crimson" />
+            </LinearLayout>
+
+            <!-- Touch Response -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Touch response"
+                android:textColor="#F0FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="34dp"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:id="@+id/btnTouchStd"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Standard"
+                    android:textColor="#DDFFFFFF"
+                    android:textSize="9.5sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_lg_opt_idle"
+                    android:layout_marginEnd="6dp" />
+
+                <TextView
+                    android:id="@+id/btnTouchUltra"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1.15"
+                    android:gravity="center"
+                    android:text="Ultra 240Hz"
+                    android:textColor="#FFFFFF"
+                    android:textSize="9.5sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_lg_opt_crimson" />
+            </LinearLayout>
+
+            <!-- Screen Refresh Rate -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Screen refresh rate"
+                android:textColor="#F0FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="34dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnFps60"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="60 Hz"
+                    android:textColor="#DDFFFFFF"
+                    android:textSize="9.5sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_lg_opt_idle"
+                    android:layout_marginEnd="5dp" />
+
+                <TextView
+                    android:id="@+id/btnFps90"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="90 Hz"
+                    android:textColor="#DDFFFFFF"
+                    android:textSize="9.5sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_lg_opt_idle"
+                    android:layout_marginEnd="5dp" />
+
+                <TextView
+                    android:id="@+id/btnFps120"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="120 Hz"
+                    android:textColor="#FFFFFF"
+                    android:textSize="9.5sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_lg_opt_crimson" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ==================== PAGE 2: DEDICATED TUNE & BOOST SECTION ==================== -->
+        <LinearLayout
+            android:id="@+id/pageHbTune"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="BOOST &amp; TUNING"
+                android:textColor="#DDFFFFFF"
+                android:textSize="8.5sp"
+                android:textStyle="bold|italic"
+                android:letterSpacing="0.18"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/btnOneClickBoost"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:gravity="center"
+                android:text="BOOST RAM &amp; PURGE"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:background="@drawable/bg_lg_boost_btn"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvBoostResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ready to optimize"
+                android:textColor="#CCFFFFFF"
+                android:textSize="8.5sp"
+                android:gravity="center"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quick Controls"
+                android:textColor="#F0FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_lg_box"
+                android:padding="10dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="38dp" android:layout_height="wrap_content" android:text="Touch" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                    <SeekBar android:id="@+id/seekSensitivity" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="14" android:progress="7" />
+                    <TextView android:id="@+id/tvSensValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FFF" android:textSize="9sp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="38dp" android:layout_height="wrap_content" android:text="Bright" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                    <SeekBar android:id="@+id/seekBrightness" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="255" android:progress="180" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="38dp" android:layout_height="wrap_content" android:text="Vol" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                    <SeekBar android:id="@+id/seekVolume" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="15" android:progress="10" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ==================== PAGE 3: TOOLS (LIQUID GLASS 2-COL GRID) ==================== -->
+        <ScrollView
+            android:id="@+id/pageHbTools"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:scrollbars="none"
+            android:overScrollMode="never">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="GAMING TOOLS"
+                    android:textColor="#DDFFFFFF"
+                    android:textSize="8.5sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.14"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolFps" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="FPS HUD" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolTouchLock" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Touch Lock" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolScreenshot" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Screenshot" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolRecord" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Record" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolCrosshair" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Crosshair" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolAutoClicker" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Auto Click" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolAiMode" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="AI Co-Pilot" android:textColor="#FFFFFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_crimson" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolCallBlock" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Block Calls" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolDnd" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="DND Block" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolDns" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="DNS Boost" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolFirewall" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Firewall" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolAudioFx" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Voice &amp; EQ" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolTimer" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Timer" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolNotes" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Notes" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolMacros" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Macros" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolCalc" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Calculator" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                    <TextView android:id="@+id/btnToolEyeShield" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Eye Shield" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" android:layout_marginEnd="6dp" />
+                    <TextView android:id="@+id/btnToolRotateLock" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:gravity="center" android:text="Rotate Lock" android:textColor="#FFF" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+                </LinearLayout>
+                <TextView android:id="@+id/btnToolExit" android:layout_width="match_parent" android:layout_height="34dp" android:gravity="center" android:text="Stop Overlay" android:textColor="#FF99AA" android:textSize="9.5sp" android:textStyle="bold" android:background="@drawable/bg_lg_opt_idle" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- ==================== PAGE 4: FLOATING APPS ==================== -->
+        <LinearLayout
+            android:id="@+id/pageHbApps"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="FLOATING APPS"
+                android:textColor="#DDFFFFFF"
+                android:textSize="8.5sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.14"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/btnOpenMiniBrowser"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:gravity="center"
+                android:text="Open Floating Mini Web"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_lg_boost_btn"
+                android:layout_marginBottom="12dp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:scrollbars="none">
+                <LinearLayout
+                    android:id="@+id/llSmartAppsBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical" />
+            </HorizontalScrollView>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

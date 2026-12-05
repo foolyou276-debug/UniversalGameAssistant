@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="318dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_glass"
+    android:orientation="vertical"
+    android:padding="13dp">
+
+    <LinearLayout android:id="@+id/aiTitleBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:drawableStart="@drawable/ic_ai" android:drawablePadding="6dp" android:text="OFFLINE VISION AI" android:textColor="#FFFFFF" android:textSize="12.5sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnAiVoiceToggle" android:layout_width="wrap_content" android:layout_height="26dp" android:background="@drawable/bg_tool_btn_active" android:gravity="center" android:paddingStart="7dp" android:paddingEnd="7dp" android:text="VOICE ON" android:textColor="#FFFFFF" android:textSize="8.5sp" android:textStyle="bold" android:layout_marginEnd="5dp" />
+        <TextView android:id="@+id/btnAiMinimize" android:layout_width="26dp" android:layout_height="26dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="-" android:textColor="#FFFFFF" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnCloseAi" android:layout_width="26dp" android:layout_height="26dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="X" android:textColor="#FF4D6D" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/btnToggleVisionAi" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_boost_btn" android:drawableStart="@drawable/ic_eyeshield" android:paddingStart="16dp" android:paddingEnd="16dp" android:gravity="center" android:text="START OFFLINE TFLITE VISION AI" android:textColor="#FFFFFF" android:textSize="10.5sp" android:textStyle="bold" android:layout_marginBottom="6dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/btnToggleLearnMode" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:drawableStart="@drawable/ic_record" android:paddingStart="10dp" android:gravity="center" android:text="LEARN FROM ME" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" android:layout_marginEnd="5dp" />
+        <TextView android:id="@+id/btnOpenHudMapper" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:drawableStart="@drawable/ic_hud_map" android:paddingStart="10dp" android:gravity="center" android:text="MAP HUD" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/btnToggleAiPilot" android:layout_width="match_parent" android:layout_height="34dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="START HUD AUTO-PILOT" android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" android:layout_marginBottom="6dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/btnAiStyleFarm" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn_active" android:gravity="center" android:text="AFK FARM" android:textColor="#FFFFFF" android:textSize="8.5sp" android:textStyle="bold" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnAiStyleCombat" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="MOVE+FIRE" android:textColor="#FFFFFF" android:textSize="8.5sp" android:textStyle="bold" android:layout_marginEnd="4dp" />
+        <TextView android:id="@+id/btnAiStyleSkip" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="AUTO LOOT" android:textColor="#FFFFFF" android:textSize="8.5sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvAiMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:background="@drawable/bg_tool_btn" android:padding="8dp" android:text="1) Map HUD buttons. 2) Tap LEARN FROM ME while playing. 3) Import trained game_brain.tflite for 15ms offline AI play." android:textColor="#FFFFFF" android:textSize="10.5sp" android:layout_marginBottom="8dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:orientation="horizontal">
+        <EditText android:id="@+id/etAiInput" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_tool_btn" android:hint="Ask AI or type 'remember ...'" android:textColor="#FFFFFF" android:textColorHint="#C9A8B0" android:textSize="11sp" android:paddingStart="8dp" android:paddingEnd="8dp" android:singleLine="true" />
+        <TextView android:id="@+id/btnAiSend" android:layout_width="48dp" android:layout_height="match_parent" android:background="@drawable/bg_tool_btn_active" android:gravity="center" android:text="ASK" android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" android:layout_marginStart="5dp" />
+    </LinearLayout>
+</LinearLayout>

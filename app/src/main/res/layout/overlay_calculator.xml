@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="250dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_glass"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <LinearLayout android:id="@+id/calcTitleBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MINI CALCULATOR (DRAG)" android:textColor="#00E5FF" android:textSize="11sp" android:textStyle="bold" />
+        <TextView android:id="@+id/btnCloseCalc" android:layout_width="26dp" android:layout_height="26dp" android:background="@drawable/bg_tool_btn" android:gravity="center" android:text="" android:textColor="#FF3D57" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvCalcDisplay" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_tool_btn" android:gravity="end|center_vertical" android:padding="8dp" android:text="0" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+    <GridLayout android:id="@+id/calcGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="4" />
+</LinearLayout>

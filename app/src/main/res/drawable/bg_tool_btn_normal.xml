@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradient bevel outline -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="135" android:startColor="#B3FFFFFF" android:centerColor="#66FF4D6D" android:endColor="#80FFFFFF" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+    <!-- Frosted button interior -->
+    <item android:left="1.2dp" android:top="1.2dp" android:right="1.2dp" android:bottom="1.2dp">
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#D92B121A" android:endColor="#D9190A0F" />
+            <corners android:radius="12.8dp" />
+        </shape>
+    </item>
+    <!-- Gloss shine -->
+    <item android:left="1.5dp" android:top="1.5dp" android:right="1.5dp" android:bottom="18dp">
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#33FFFFFF" android:endColor="#00FFFFFF" />
+            <corners android:topLeftRadius="12dp" android:topRightRadius="12dp" />
+        </shape>
+    </item>
+</layer-list>

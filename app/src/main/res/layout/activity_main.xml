@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#090612">
+
+    <!-- Animated Cyber Grid + Full-Screen Neon Perimeter Outline + Top Trapezoid Notch -->
+    <com.universal.gameassistant.VSpaceHudFrameView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Hidden telemetry/tool anchors kept GONE for zero clutter & zero NPE -->
+    <TextView android:id="@+id/tvDashTemp" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <TextView android:id="@+id/tvDashRam" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <TextView android:id="@+id/tvDashBat" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <View android:id="@+id/btnFirewallPicker" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <View android:id="@+id/btnTouchTester" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <View android:id="@+id/btnPlaytimeStats" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="0dp">
+
+        <!-- TOP-LEFT OUTLINED BRAND BADGE -->
+        <LinearLayout
+            android:id="@+id/topLeftBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_vspace_pod"
+            android:paddingStart="8dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_app_logo_circle"
+                android:contentDescription="Logo" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GAME V-SPACE"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.12" />
+
+                <TextView
+                    android:id="@+id/tvDeviceSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ANDROID 10-17+ PRO"
+                    android:textColor="#F0ABFC"
+                    android:textSize="8sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- TOP-RIGHT DARK OUTLINED CHIPS -->
+        <LinearLayout
+            android:id="@+id/topRightBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvDashHz"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="120 Hz"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_vspace_chip"
+                android:layout_marginEnd="6dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAddGame"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="+ ADD"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_vspace_chip"
+                android:layout_marginEnd="6dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnOpenPermissions"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="SETUP"
+                android:textColor="#F5D0FE"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_vspace_chip" />
+        </LinearLayout>
+
+        <!-- DEAD-CENTER FULL-WIDTH HERO GAME CAROUSEL -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:layout_centerInParent="true">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvGames"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:overScrollMode="never" />
+
+            <TextView
+                android:id="@+id/tvEmptyGames"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Tap + ADD to load your games"
+                android:textColor="#F0ABFC"
+                android:textSize="12sp"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <!-- BOTTOM-CENTER OUTLINED TRAPEZOID BOOST BAR + SLEEK DARK WINGS -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:orientation="horizontal"
+            android:gravity="bottom">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnEdgeSide"
+                android:layout_width="96dp"
+                android:layout_height="32dp"
+                android:minHeight="0dp"
+                android:text="LEFT EDGE"
+                android:textColor="#F5D0FE"
+                android:textSize="9.5sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_vspace_wing"
+                android:layout_marginBottom="4dp"
+                android:layout_marginEnd="8dp" />
+
+            <com.universal.gameassistant.VSpaceTrapezoidButton
+                android:id="@+id/btnToggleSidebar"
+                android:layout_width="206dp"
+                android:layout_height="44dp"
+                android:text="START"
+                android:textColor="#160724"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.18" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnHudMapper"
+                android:layout_width="86dp"
+                android:layout_height="32dp"
+                android:minHeight="0dp"
+                android:text="MAP HUD"
+                android:textColor="#F5D0FE"
+                android:textSize="9.5sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_vspace_wing"
+                android:layout_marginBottom="4dp"
+                android:layout_marginStart="8dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnImportTflite"
+                android:layout_width="82dp"
+                android:layout_height="32dp"
+                android:minHeight="0dp"
+                android:text="AI MODEL"
+                android:textColor="#FFFFFF"
+                android:textSize="9.5sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_vspace_wing"
+                android:layout_marginBottom="4dp"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>
